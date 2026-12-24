@@ -1,0 +1,12 @@
+{
+  "name": "ha-firemote-mdns",
+  "version": "4.1.9-mdns.2",
+  "private": true,
+  "license": "GPL-3.0",
+  "scripts": {
+    "build": "esbuild source/HA-Firemote-mdns.js --bundle --format=esm --target=es2020 --legal-comments=inline --outfile=HA-Firemote-mdns.js --banner:js=\"/* Firemote v4.1.9-mdns.2 — GPL-3.0; upstream PRProd/HA-Firemote. Modified ADB mDNS adaptation, 2026-12-23. Corresponding editable modules and build instructions in source/ and README.md. */\""
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

@@ -1,0 +1,12 @@
+1. Extract this ZIP and upload all contents to the ROOT of HA_FireMote on GitHub.
+   Replace the existing HA-Firemote-mdns.js and START-HERE.txt. Include README.md,
+   hacs.json, LICENSE, UPSTREAM-README.md, package.json, and the complete source/
+   folder. The root JavaScript file is now self-contained.
+2. In Home Assistant remove the incorrect /blob/main/ GitHub resource only.
+3. Settings > Marketplace > Add from link
+   https://github.com/308westhickoryhills-design/HA_FireMote
+   Select Dashboard / plugin if asked. Add and Install.
+4. Refresh HA and add Firemote Card (ADB mDNS).
+   Use your ADB mDNS media_player entity, not the old androidtv entity.
+5. Test the card on your one TV before migrating other devices.
+   No need to run two ADB integrations for the new card itself.
